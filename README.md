@@ -7,4 +7,4 @@
 - support.html – підтримка
 
 Контактний email уже вписаний.
-Рядок GOOGLE_SITE_VERIFICATION в index.html треба замінити на meta-тег із Search Console.
+Meta-тег Search Console уже доданий в index.html.
