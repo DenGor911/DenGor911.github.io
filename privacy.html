@@ -3,19 +3,19 @@
 <title>Folders2Cell – Privacy Policy</title><link rel="stylesheet" href="style.css"></head>
 <body><nav><a href="./">Folders2Cell</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="support.html">Support</a></nav>
 <h1>Privacy Policy</h1>
-<p>Last updated: November 29, 2026</p>
+<p>Last updated: December 22, 2026</p>
 <p>This Privacy Policy explains how the Folders2Cell Google Sheets add-on ("Folders2Cell", "the add-on", "we") handles your information. Folders2Cell is designed to work entirely inside your own Google account. We do not run our own servers and we do not collect, store or sell your data.</p>
 
 <h2>1. Data the add-on accesses</h2>
 <p>Folders2Cell requests only these Google OAuth permissions (scopes):</p>
 <ul>
 <li><b>See, edit, create and delete only the specific Google Drive files you use with this app</b> (<code>drive.file</code>). Used to create folders in your Google Drive and to open the folder you choose in the Google Drive picker. The add-on cannot see any other files in your Drive.</li>
-<li><b>View and manage spreadsheets that this application has been installed in</b> (<code>spreadsheets.currentonly</code>). Used to read the names in the cells you select and to write folder links into the current spreadsheet only.</li>
+<li><b>View and manage spreadsheets that this application has been installed in</b> (<code>spreadsheets.currentonly</code>). Used to read the names of the current spreadsheet and sheet, to see which cells you selected and whether they already contain data, and to write folder links into the current spreadsheet only.</li>
 <li><b>Display and run third-party web content in prompts and sidebars inside Google applications</b> (<code>script.container.ui</code>). Used to show the add-on's sidebar and dialogs.</li>
 </ul>
 
 <h2>2. How the data is used</h2>
-<p>Cell values are used only to name the folders you ask the add-on to create. Folder IDs and links are written back into your spreadsheet. All processing happens inside Google Apps Script under your Google account.</p>
+<p>Folders are named after the sheet and the cell address (for example, Sheet1B10). Cell values are checked only to warn you before existing data is replaced; they are not stored or used in folder names. Folder IDs and links are written back into your spreadsheet. All processing happens inside Google Apps Script under your Google account.</p>
 
 <h2>3. Data storage</h2>
 <p>The add-on saves your settings (for example, the target folder, icon, icon size and language) using Google Apps Script Properties Service, which is stored in your Google account and in the spreadsheet. We have no access to it. No data is sent to any server owned by us or by third parties.</p>
